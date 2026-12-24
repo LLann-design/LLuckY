@@ -1,0 +1,13 @@
+{
+  "name": "Lucky Jar｜幸運補給站",
+  "short_name": "Lucky Jar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171522",
+  "theme_color": "#171522",
+  "description": "每天領取一份小小祝福的幸運瓶子",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
